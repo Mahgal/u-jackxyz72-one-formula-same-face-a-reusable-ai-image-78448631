@@ -26,7 +26,8 @@ How the formula is built:
 * Revised once before this rewrite: the checklist gained
   the mirror test (flip the image; mole must move sides)
   because it is the fastest drift detector there is.
-* Gate is 1000 characters. The formula fits, untrimmed.
+* Gate is 1000 characters; 969 spends nearly all of it
+  on locks and scenes, none on preamble.
 """
 import hashlib
 import json
